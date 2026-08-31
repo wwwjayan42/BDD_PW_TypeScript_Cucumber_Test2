@@ -1,7 +1,7 @@
 @Regression
 Feature: Login Feature
     This feature is to test login functionalities
-
+#Set the record
 Background:
     Given navigate to application website
 
